@@ -1,0 +1,9 @@
+*.pbix.tmp
+*.pbit.tmp
+*.abf
+*.pbit
+*.slicerFiles
+Desktop.ini
+.DS_Store
+notes.md
+*.txt
